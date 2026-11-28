@@ -1,0 +1,2214 @@
+{
+  "name": "nonneg_n100_baja_s1",
+  "unit": "km",
+  "directed": true,
+  "nodes": [
+    {
+      "id": "N001",
+      "name": "Nodo 1"
+    },
+    {
+      "id": "N002",
+      "name": "Nodo 2"
+    },
+    {
+      "id": "N003",
+      "name": "Nodo 3"
+    },
+    {
+      "id": "N004",
+      "name": "Nodo 4"
+    },
+    {
+      "id": "N005",
+      "name": "Nodo 5"
+    },
+    {
+      "id": "N006",
+      "name": "Nodo 6"
+    },
+    {
+      "id": "N007",
+      "name": "Nodo 7"
+    },
+    {
+      "id": "N008",
+      "name": "Nodo 8"
+    },
+    {
+      "id": "N009",
+      "name": "Nodo 9"
+    },
+    {
+      "id": "N010",
+      "name": "Nodo 10"
+    },
+    {
+      "id": "N011",
+      "name": "Nodo 11"
+    },
+    {
+      "id": "N012",
+      "name": "Nodo 12"
+    },
+    {
+      "id": "N013",
+      "name": "Nodo 13"
+    },
+    {
+      "id": "N014",
+      "name": "Nodo 14"
+    },
+    {
+      "id": "N015",
+      "name": "Nodo 15"
+    },
+    {
+      "id": "N016",
+      "name": "Nodo 16"
+    },
+    {
+      "id": "N017",
+      "name": "Nodo 17"
+    },
+    {
+      "id": "N018",
+      "name": "Nodo 18"
+    },
+    {
+      "id": "N019",
+      "name": "Nodo 19"
+    },
+    {
+      "id": "N020",
+      "name": "Nodo 20"
+    },
+    {
+      "id": "N021",
+      "name": "Nodo 21"
+    },
+    {
+      "id": "N022",
+      "name": "Nodo 22"
+    },
+    {
+      "id": "N023",
+      "name": "Nodo 23"
+    },
+    {
+      "id": "N024",
+      "name": "Nodo 24"
+    },
+    {
+      "id": "N025",
+      "name": "Nodo 25"
+    },
+    {
+      "id": "N026",
+      "name": "Nodo 26"
+    },
+    {
+      "id": "N027",
+      "name": "Nodo 27"
+    },
+    {
+      "id": "N028",
+      "name": "Nodo 28"
+    },
+    {
+      "id": "N029",
+      "name": "Nodo 29"
+    },
+    {
+      "id": "N030",
+      "name": "Nodo 30"
+    },
+    {
+      "id": "N031",
+      "name": "Nodo 31"
+    },
+    {
+      "id": "N032",
+      "name": "Nodo 32"
+    },
+    {
+      "id": "N033",
+      "name": "Nodo 33"
+    },
+    {
+      "id": "N034",
+      "name": "Nodo 34"
+    },
+    {
+      "id": "N035",
+      "name": "Nodo 35"
+    },
+    {
+      "id": "N036",
+      "name": "Nodo 36"
+    },
+    {
+      "id": "N037",
+      "name": "Nodo 37"
+    },
+    {
+      "id": "N038",
+      "name": "Nodo 38"
+    },
+    {
+      "id": "N039",
+      "name": "Nodo 39"
+    },
+    {
+      "id": "N040",
+      "name": "Nodo 40"
+    },
+    {
+      "id": "N041",
+      "name": "Nodo 41"
+    },
+    {
+      "id": "N042",
+      "name": "Nodo 42"
+    },
+    {
+      "id": "N043",
+      "name": "Nodo 43"
+    },
+    {
+      "id": "N044",
+      "name": "Nodo 44"
+    },
+    {
+      "id": "N045",
+      "name": "Nodo 45"
+    },
+    {
+      "id": "N046",
+      "name": "Nodo 46"
+    },
+    {
+      "id": "N047",
+      "name": "Nodo 47"
+    },
+    {
+      "id": "N048",
+      "name": "Nodo 48"
+    },
+    {
+      "id": "N049",
+      "name": "Nodo 49"
+    },
+    {
+      "id": "N050",
+      "name": "Nodo 50"
+    },
+    {
+      "id": "N051",
+      "name": "Nodo 51"
+    },
+    {
+      "id": "N052",
+      "name": "Nodo 52"
+    },
+    {
+      "id": "N053",
+      "name": "Nodo 53"
+    },
+    {
+      "id": "N054",
+      "name": "Nodo 54"
+    },
+    {
+      "id": "N055",
+      "name": "Nodo 55"
+    },
+    {
+      "id": "N056",
+      "name": "Nodo 56"
+    },
+    {
+      "id": "N057",
+      "name": "Nodo 57"
+    },
+    {
+      "id": "N058",
+      "name": "Nodo 58"
+    },
+    {
+      "id": "N059",
+      "name": "Nodo 59"
+    },
+    {
+      "id": "N060",
+      "name": "Nodo 60"
+    },
+    {
+      "id": "N061",
+      "name": "Nodo 61"
+    },
+    {
+      "id": "N062",
+      "name": "Nodo 62"
+    },
+    {
+      "id": "N063",
+      "name": "Nodo 63"
+    },
+    {
+      "id": "N064",
+      "name": "Nodo 64"
+    },
+    {
+      "id": "N065",
+      "name": "Nodo 65"
+    },
+    {
+      "id": "N066",
+      "name": "Nodo 66"
+    },
+    {
+      "id": "N067",
+      "name": "Nodo 67"
+    },
+    {
+      "id": "N068",
+      "name": "Nodo 68"
+    },
+    {
+      "id": "N069",
+      "name": "Nodo 69"
+    },
+    {
+      "id": "N070",
+      "name": "Nodo 70"
+    },
+    {
+      "id": "N071",
+      "name": "Nodo 71"
+    },
+    {
+      "id": "N072",
+      "name": "Nodo 72"
+    },
+    {
+      "id": "N073",
+      "name": "Nodo 73"
+    },
+    {
+      "id": "N074",
+      "name": "Nodo 74"
+    },
+    {
+      "id": "N075",
+      "name": "Nodo 75"
+    },
+    {
+      "id": "N076",
+      "name": "Nodo 76"
+    },
+    {
+      "id": "N077",
+      "name": "Nodo 77"
+    },
+    {
+      "id": "N078",
+      "name": "Nodo 78"
+    },
+    {
+      "id": "N079",
+      "name": "Nodo 79"
+    },
+    {
+      "id": "N080",
+      "name": "Nodo 80"
+    },
+    {
+      "id": "N081",
+      "name": "Nodo 81"
+    },
+    {
+      "id": "N082",
+      "name": "Nodo 82"
+    },
+    {
+      "id": "N083",
+      "name": "Nodo 83"
+    },
+    {
+      "id": "N084",
+      "name": "Nodo 84"
+    },
+    {
+      "id": "N085",
+      "name": "Nodo 85"
+    },
+    {
+      "id": "N086",
+      "name": "Nodo 86"
+    },
+    {
+      "id": "N087",
+      "name": "Nodo 87"
+    },
+    {
+      "id": "N088",
+      "name": "Nodo 88"
+    },
+    {
+      "id": "N089",
+      "name": "Nodo 89"
+    },
+    {
+      "id": "N090",
+      "name": "Nodo 90"
+    },
+    {
+      "id": "N091",
+      "name": "Nodo 91"
+    },
+    {
+      "id": "N092",
+      "name": "Nodo 92"
+    },
+    {
+      "id": "N093",
+      "name": "Nodo 93"
+    },
+    {
+      "id": "N094",
+      "name": "Nodo 94"
+    },
+    {
+      "id": "N095",
+      "name": "Nodo 95"
+    },
+    {
+      "id": "N096",
+      "name": "Nodo 96"
+    },
+    {
+      "id": "N097",
+      "name": "Nodo 97"
+    },
+    {
+      "id": "N098",
+      "name": "Nodo 98"
+    },
+    {
+      "id": "N099",
+      "name": "Nodo 99"
+    },
+    {
+      "id": "N100",
+      "name": "Nodo 100"
+    }
+  ],
+  "edges": [
+    {
+      "source": "N001",
+      "target": "N027",
+      "weight": 15.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N001",
+      "target": "N078",
+      "weight": 79.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N001",
+      "target": "N096",
+      "weight": 76.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N002",
+      "target": "N042",
+      "weight": 49.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N002",
+      "target": "N070",
+      "weight": 10.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N003",
+      "target": "N007",
+      "weight": 74.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N003",
+      "target": "N044",
+      "weight": 71.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N003",
+      "target": "N079",
+      "weight": 29.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N003",
+      "target": "N086",
+      "weight": 73.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N003",
+      "target": "N088",
+      "weight": 11.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N003",
+      "target": "N099",
+      "weight": 35.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N004",
+      "target": "N003",
+      "weight": 47.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N004",
+      "target": "N049",
+      "weight": 38.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N004",
+      "target": "N063",
+      "weight": 73.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N004",
+      "target": "N096",
+      "weight": 69.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N005",
+      "target": "N021",
+      "weight": 15.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N005",
+      "target": "N069",
+      "weight": 59.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N006",
+      "target": "N014",
+      "weight": 36.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N006",
+      "target": "N043",
+      "weight": 14.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N006",
+      "target": "N059",
+      "weight": 6.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N006",
+      "target": "N091",
+      "weight": 38.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N007",
+      "target": "N027",
+      "weight": 2.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N007",
+      "target": "N035",
+      "weight": 79.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N007",
+      "target": "N042",
+      "weight": 86.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N007",
+      "target": "N056",
+      "weight": 2.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N007",
+      "target": "N076",
+      "weight": 12.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N008",
+      "target": "N068",
+      "weight": 53.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N008",
+      "target": "N094",
+      "weight": 15.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N009",
+      "target": "N098",
+      "weight": 6.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N010",
+      "target": "N011",
+      "weight": 25.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N010",
+      "target": "N040",
+      "weight": 31.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N010",
+      "target": "N084",
+      "weight": 76.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N011",
+      "target": "N082",
+      "weight": 54.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N011",
+      "target": "N093",
+      "weight": 21.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N012",
+      "target": "N007",
+      "weight": 15.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N012",
+      "target": "N063",
+      "weight": 58.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N012",
+      "target": "N079",
+      "weight": 22.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N012",
+      "target": "N083",
+      "weight": 88.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N013",
+      "target": "N025",
+      "weight": 31.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N013",
+      "target": "N027",
+      "weight": 21.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N013",
+      "target": "N079",
+      "weight": 96.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N014",
+      "target": "N076",
+      "weight": 14.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N014",
+      "target": "N092",
+      "weight": 56.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N015",
+      "target": "N017",
+      "weight": 49.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N015",
+      "target": "N036",
+      "weight": 70.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N016",
+      "target": "N032",
+      "weight": 38.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N016",
+      "target": "N033",
+      "weight": 71.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N017",
+      "target": "N012",
+      "weight": 33.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N017",
+      "target": "N056",
+      "weight": 92.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N017",
+      "target": "N081",
+      "weight": 62.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N018",
+      "target": "N044",
+      "weight": 41.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N018",
+      "target": "N046",
+      "weight": 13.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N018",
+      "target": "N054",
+      "weight": 27.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N019",
+      "target": "N018",
+      "weight": 84.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N019",
+      "target": "N031",
+      "weight": 41.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N019",
+      "target": "N079",
+      "weight": 6.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N020",
+      "target": "N005",
+      "weight": 4.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N020",
+      "target": "N009",
+      "weight": 2.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N020",
+      "target": "N088",
+      "weight": 38.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N021",
+      "target": "N039",
+      "weight": 93.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N021",
+      "target": "N091",
+      "weight": 77.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N022",
+      "target": "N002",
+      "weight": 41.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N022",
+      "target": "N008",
+      "weight": 58.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N022",
+      "target": "N062",
+      "weight": 51.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N022",
+      "target": "N081",
+      "weight": 41.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N023",
+      "target": "N015",
+      "weight": 52.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N023",
+      "target": "N026",
+      "weight": 9.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N023",
+      "target": "N061",
+      "weight": 9.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N023",
+      "target": "N064",
+      "weight": 41.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N024",
+      "target": "N095",
+      "weight": 77.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N025",
+      "target": "N049",
+      "weight": 59.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N025",
+      "target": "N053",
+      "weight": 15.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N025",
+      "target": "N064",
+      "weight": 33.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N026",
+      "target": "N048",
+      "weight": 28.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N027",
+      "target": "N024",
+      "weight": 80.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N027",
+      "target": "N046",
+      "weight": 100.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N027",
+      "target": "N049",
+      "weight": 70.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N027",
+      "target": "N070",
+      "weight": 89.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N027",
+      "target": "N080",
+      "weight": 61.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N028",
+      "target": "N084",
+      "weight": 85.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N028",
+      "target": "N090",
+      "weight": 46.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N028",
+      "target": "N100",
+      "weight": 34.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N029",
+      "target": "N011",
+      "weight": 24.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N029",
+      "target": "N019",
+      "weight": 70.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N029",
+      "target": "N038",
+      "weight": 27.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N029",
+      "target": "N068",
+      "weight": 40.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N029",
+      "target": "N099",
+      "weight": 26.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N030",
+      "target": "N035",
+      "weight": 32.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N030",
+      "target": "N064",
+      "weight": 47.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N031",
+      "target": "N022",
+      "weight": 11.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N031",
+      "target": "N074",
+      "weight": 36.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N031",
+      "target": "N087",
+      "weight": 12.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N032",
+      "target": "N044",
+      "weight": 97.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N032",
+      "target": "N046",
+      "weight": 58.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N033",
+      "target": "N009",
+      "weight": 12.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N033",
+      "target": "N047",
+      "weight": 84.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N034",
+      "target": "N025",
+      "weight": 74.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N034",
+      "target": "N037",
+      "weight": 83.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N034",
+      "target": "N043",
+      "weight": 44.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N034",
+      "target": "N052",
+      "weight": 30.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N034",
+      "target": "N059",
+      "weight": 50.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N035",
+      "target": "N036",
+      "weight": 40.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N035",
+      "target": "N041",
+      "weight": 6.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N035",
+      "target": "N093",
+      "weight": 42.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N035",
+      "target": "N096",
+      "weight": 24.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N036",
+      "target": "N047",
+      "weight": 41.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N036",
+      "target": "N061",
+      "weight": 75.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N036",
+      "target": "N062",
+      "weight": 39.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N036",
+      "target": "N094",
+      "weight": 32.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N037",
+      "target": "N039",
+      "weight": 43.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N037",
+      "target": "N085",
+      "weight": 13.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N037",
+      "target": "N089",
+      "weight": 70.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N038",
+      "target": "N031",
+      "weight": 79.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N038",
+      "target": "N066",
+      "weight": 75.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N038",
+      "target": "N069",
+      "weight": 77.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N038",
+      "target": "N095",
+      "weight": 12.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N039",
+      "target": "N010",
+      "weight": 32.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N039",
+      "target": "N040",
+      "weight": 29.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N039",
+      "target": "N082",
+      "weight": 3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N040",
+      "target": "N023",
+      "weight": 32.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N040",
+      "target": "N032",
+      "weight": 52.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N040",
+      "target": "N080",
+      "weight": 10.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N041",
+      "target": "N014",
+      "weight": 35.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N042",
+      "target": "N072",
+      "weight": 71.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N042",
+      "target": "N087",
+      "weight": 10.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N043",
+      "target": "N019",
+      "weight": 94.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N043",
+      "target": "N037",
+      "weight": 10.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N043",
+      "target": "N067",
+      "weight": 3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N043",
+      "target": "N068",
+      "weight": 82.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N043",
+      "target": "N069",
+      "weight": 2.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N044",
+      "target": "N020",
+      "weight": 38.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N044",
+      "target": "N062",
+      "weight": 97.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N045",
+      "target": "N037",
+      "weight": 46.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N045",
+      "target": "N057",
+      "weight": 64.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N045",
+      "target": "N082",
+      "weight": 61.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N045",
+      "target": "N092",
+      "weight": 20.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N046",
+      "target": "N002",
+      "weight": 13.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N046",
+      "target": "N020",
+      "weight": 65.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N046",
+      "target": "N064",
+      "weight": 100.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N047",
+      "target": "N083",
+      "weight": 42.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N048",
+      "target": "N002",
+      "weight": 10.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N048",
+      "target": "N004",
+      "weight": 66.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N048",
+      "target": "N032",
+      "weight": 86.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N049",
+      "target": "N054",
+      "weight": 23.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N049",
+      "target": "N069",
+      "weight": 23.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N049",
+      "target": "N084",
+      "weight": 100.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N050",
+      "target": "N004",
+      "weight": 20.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N050",
+      "target": "N024",
+      "weight": 19.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N050",
+      "target": "N051",
+      "weight": 41.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N050",
+      "target": "N081",
+      "weight": 40.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N050",
+      "target": "N093",
+      "weight": 14.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N051",
+      "target": "N097",
+      "weight": 91.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N052",
+      "target": "N005",
+      "weight": 66.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N052",
+      "target": "N023",
+      "weight": 78.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N052",
+      "target": "N089",
+      "weight": 38.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N053",
+      "target": "N016",
+      "weight": 17.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N053",
+      "target": "N092",
+      "weight": 27.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N054",
+      "target": "N038",
+      "weight": 19.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N054",
+      "target": "N063",
+      "weight": 70.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N054",
+      "target": "N072",
+      "weight": 93.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N054",
+      "target": "N084",
+      "weight": 5.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N055",
+      "target": "N028",
+      "weight": 100.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N055",
+      "target": "N040",
+      "weight": 41.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N055",
+      "target": "N080",
+      "weight": 80.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N056",
+      "target": "N036",
+      "weight": 87.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N056",
+      "target": "N050",
+      "weight": 71.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N056",
+      "target": "N055",
+      "weight": 96.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N057",
+      "target": "N029",
+      "weight": 89.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N057",
+      "target": "N066",
+      "weight": 27.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N057",
+      "target": "N070",
+      "weight": 23.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N057",
+      "target": "N090",
+      "weight": 39.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N057",
+      "target": "N100",
+      "weight": 56.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N058",
+      "target": "N040",
+      "weight": 69.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N058",
+      "target": "N048",
+      "weight": 21.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N058",
+      "target": "N059",
+      "weight": 7.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N058",
+      "target": "N064",
+      "weight": 92.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N058",
+      "target": "N087",
+      "weight": 86.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N059",
+      "target": "N001",
+      "weight": 32.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N059",
+      "target": "N077",
+      "weight": 33.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N060",
+      "target": "N007",
+      "weight": 100.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N060",
+      "target": "N044",
+      "weight": 9.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N060",
+      "target": "N066",
+      "weight": 88.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N061",
+      "target": "N058",
+      "weight": 58.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N061",
+      "target": "N098",
+      "weight": 56.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N062",
+      "target": "N023",
+      "weight": 71.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N062",
+      "target": "N055",
+      "weight": 33.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N063",
+      "target": "N013",
+      "weight": 70.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N064",
+      "target": "N016",
+      "weight": 57.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N064",
+      "target": "N020",
+      "weight": 69.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N064",
+      "target": "N041",
+      "weight": 59.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N064",
+      "target": "N057",
+      "weight": 2.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N065",
+      "target": "N006",
+      "weight": 51.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N065",
+      "target": "N016",
+      "weight": 44.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N065",
+      "target": "N063",
+      "weight": 22.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N066",
+      "target": "N021",
+      "weight": 34.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N066",
+      "target": "N052",
+      "weight": 63.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N067",
+      "target": "N003",
+      "weight": 4.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N067",
+      "target": "N017",
+      "weight": 83.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N067",
+      "target": "N043",
+      "weight": 54.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N068",
+      "target": "N026",
+      "weight": 74.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N068",
+      "target": "N047",
+      "weight": 3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N068",
+      "target": "N062",
+      "weight": 8.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N068",
+      "target": "N098",
+      "weight": 89.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N069",
+      "target": "N096",
+      "weight": 46.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N070",
+      "target": "N012",
+      "weight": 75.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N070",
+      "target": "N028",
+      "weight": 18.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N070",
+      "target": "N057",
+      "weight": 76.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N070",
+      "target": "N075",
+      "weight": 17.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N071",
+      "target": "N019",
+      "weight": 18.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N071",
+      "target": "N038",
+      "weight": 34.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N072",
+      "target": "N024",
+      "weight": 36.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N072",
+      "target": "N027",
+      "weight": 51.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N072",
+      "target": "N033",
+      "weight": 73.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N072",
+      "target": "N060",
+      "weight": 52.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N072",
+      "target": "N077",
+      "weight": 23.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N073",
+      "target": "N017",
+      "weight": 79.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N073",
+      "target": "N018",
+      "weight": 12.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N073",
+      "target": "N039",
+      "weight": 30.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N074",
+      "target": "N026",
+      "weight": 63.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N075",
+      "target": "N003",
+      "weight": 1.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N075",
+      "target": "N051",
+      "weight": 23.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N076",
+      "target": "N030",
+      "weight": 68.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N076",
+      "target": "N038",
+      "weight": 41.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N076",
+      "target": "N073",
+      "weight": 65.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N077",
+      "target": "N002",
+      "weight": 84.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N077",
+      "target": "N040",
+      "weight": 57.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N077",
+      "target": "N060",
+      "weight": 88.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N077",
+      "target": "N076",
+      "weight": 82.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N078",
+      "target": "N005",
+      "weight": 94.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N078",
+      "target": "N056",
+      "weight": 29.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N079",
+      "target": "N072",
+      "weight": 31.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N080",
+      "target": "N021",
+      "weight": 41.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N080",
+      "target": "N024",
+      "weight": 64.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N081",
+      "target": "N034",
+      "weight": 88.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N081",
+      "target": "N044",
+      "weight": 62.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N082",
+      "target": "N001",
+      "weight": 29.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N082",
+      "target": "N008",
+      "weight": 92.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N082",
+      "target": "N045",
+      "weight": 53.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N082",
+      "target": "N072",
+      "weight": 44.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N083",
+      "target": "N012",
+      "weight": 72.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N083",
+      "target": "N032",
+      "weight": 79.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N084",
+      "target": "N001",
+      "weight": 94.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N084",
+      "target": "N055",
+      "weight": 84.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N084",
+      "target": "N061",
+      "weight": 36.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N084",
+      "target": "N097",
+      "weight": 83.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N085",
+      "target": "N028",
+      "weight": 29.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N085",
+      "target": "N038",
+      "weight": 7.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N085",
+      "target": "N051",
+      "weight": 10.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N085",
+      "target": "N058",
+      "weight": 98.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N085",
+      "target": "N065",
+      "weight": 66.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N086",
+      "target": "N008",
+      "weight": 83.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N086",
+      "target": "N028",
+      "weight": 48.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N086",
+      "target": "N041",
+      "weight": 21.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N086",
+      "target": "N068",
+      "weight": 66.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N086",
+      "target": "N090",
+      "weight": 99.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N087",
+      "target": "N036",
+      "weight": 27.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N087",
+      "target": "N071",
+      "weight": 40.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N087",
+      "target": "N089",
+      "weight": 39.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N088",
+      "target": "N043",
+      "weight": 89.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N088",
+      "target": "N059",
+      "weight": 39.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N089",
+      "target": "N017",
+      "weight": 71.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N089",
+      "target": "N071",
+      "weight": 48.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N090",
+      "target": "N002",
+      "weight": 22.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N090",
+      "target": "N004",
+      "weight": 90.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N090",
+      "target": "N034",
+      "weight": 90.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N090",
+      "target": "N099",
+      "weight": 95.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N091",
+      "target": "N003",
+      "weight": 60.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N091",
+      "target": "N022",
+      "weight": 77.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N091",
+      "target": "N030",
+      "weight": 11.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N091",
+      "target": "N067",
+      "weight": 16.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N092",
+      "target": "N007",
+      "weight": 78.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N092",
+      "target": "N055",
+      "weight": 66.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N092",
+      "target": "N061",
+      "weight": 74.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N092",
+      "target": "N066",
+      "weight": 49.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N092",
+      "target": "N100",
+      "weight": 23.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N093",
+      "target": "N001",
+      "weight": 20.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N093",
+      "target": "N009",
+      "weight": 33.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N093",
+      "target": "N014",
+      "weight": 55.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N093",
+      "target": "N016",
+      "weight": 28.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N093",
+      "target": "N069",
+      "weight": 73.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N094",
+      "target": "N057",
+      "weight": 93.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N094",
+      "target": "N074",
+      "weight": 97.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N094",
+      "target": "N085",
+      "weight": 7.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N095",
+      "target": "N018",
+      "weight": 64.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N095",
+      "target": "N031",
+      "weight": 88.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N095",
+      "target": "N045",
+      "weight": 51.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N096",
+      "target": "N022",
+      "weight": 92.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N096",
+      "target": "N030",
+      "weight": 82.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N096",
+      "target": "N035",
+      "weight": 45.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N096",
+      "target": "N086",
+      "weight": 50.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N097",
+      "target": "N027",
+      "weight": 66.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N097",
+      "target": "N059",
+      "weight": 22.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N097",
+      "target": "N091",
+      "weight": 70.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N097",
+      "target": "N096",
+      "weight": 94.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N098",
+      "target": "N070",
+      "weight": 6.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N098",
+      "target": "N073",
+      "weight": 68.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N099",
+      "target": "N055",
+      "weight": 12.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N099",
+      "target": "N074",
+      "weight": 33.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N099",
+      "target": "N087",
+      "weight": 81.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N100",
+      "target": "N065",
+      "weight": 13.0,
+      "bidirectional": false
+    }
+  ],
+  "metadata": {
+    "kind": "nonnegative",
+    "seed": 1,
+    "density": "baja"
+  }
+}

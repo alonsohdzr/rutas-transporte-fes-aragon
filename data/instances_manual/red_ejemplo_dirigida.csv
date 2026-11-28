@@ -1,0 +1,14 @@
+# name: red_ejemplo_dirigida
+# unit: km
+# directed: true
+record,id,name,source,target,weight,bidirectional
+node,A,Nodo A,,,,
+node,B,Nodo B,,,,
+node,C,Nodo C,,,,
+node,D,Nodo D,,,,
+node,Z,Nodo Z,,,,
+edge,,,A,B,4,false
+edge,,,A,C,1,false
+edge,,,C,B,2,false
+edge,,,B,D,1,false
+edge,,,C,D,5,false

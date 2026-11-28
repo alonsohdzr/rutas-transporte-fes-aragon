@@ -1,0 +1,93 @@
+{
+    "name":  "red_casos_especiales",
+    "unit":  "km",
+    "directed":  true,
+    "nodes":  [
+                  {
+                      "id":  "A",
+                      "name":  "Nodo A"
+                  },
+                  {
+                      "id":  "B",
+                      "name":  "Nodo B"
+                  },
+                  {
+                      "id":  "C",
+                      "name":  "Nodo C"
+                  },
+                  {
+                      "id":  "D",
+                      "name":  "Nodo D"
+                  },
+                  {
+                      "id":  "E",
+                      "name":  "Nodo E"
+                  },
+                  {
+                      "id":  "L",
+                      "name":  "Nodo L"
+                  }
+              ],
+    "edges":  [
+                  {
+                      "source":  "A",
+                      "target":  "B",
+                      "weight":  0,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "B",
+                      "target":  "C",
+                      "weight":  0,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "A",
+                      "target":  "C",
+                      "weight":  5,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "A",
+                      "target":  "D",
+                      "weight":  7,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "A",
+                      "target":  "D",
+                      "weight":  4,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "A",
+                      "target":  "D",
+                      "weight":  6,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "C",
+                      "target":  "D",
+                      "weight":  1,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "D",
+                      "target":  "E",
+                      "weight":  3,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "C",
+                      "target":  "C",
+                      "weight":  2,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "L",
+                      "target":  "L",
+                      "weight":  "-1",
+                      "bidirectional":  false
+                  }
+              ]
+}

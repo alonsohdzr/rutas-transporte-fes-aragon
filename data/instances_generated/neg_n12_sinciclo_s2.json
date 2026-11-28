@@ -1,0 +1,279 @@
+{
+  "name": "neg_n12_sinciclo_s2",
+  "unit": "min",
+  "directed": true,
+  "nodes": [
+    {
+      "id": "N01",
+      "name": "Nodo 1"
+    },
+    {
+      "id": "N02",
+      "name": "Nodo 2"
+    },
+    {
+      "id": "N03",
+      "name": "Nodo 3"
+    },
+    {
+      "id": "N04",
+      "name": "Nodo 4"
+    },
+    {
+      "id": "N05",
+      "name": "Nodo 5"
+    },
+    {
+      "id": "N06",
+      "name": "Nodo 6"
+    },
+    {
+      "id": "N07",
+      "name": "Nodo 7"
+    },
+    {
+      "id": "N08",
+      "name": "Nodo 8"
+    },
+    {
+      "id": "N09",
+      "name": "Nodo 9"
+    },
+    {
+      "id": "N10",
+      "name": "Nodo 10"
+    },
+    {
+      "id": "N11",
+      "name": "Nodo 11"
+    },
+    {
+      "id": "N12",
+      "name": "Nodo 12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "N01",
+      "target": "N05",
+      "weight": 9.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N01",
+      "target": "N06",
+      "weight": 6.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N02",
+      "target": "N05",
+      "weight": 10.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N02",
+      "target": "N11",
+      "weight": 3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N02",
+      "target": "N12",
+      "weight": -4.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N03",
+      "target": "N02",
+      "weight": 5.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N03",
+      "target": "N07",
+      "weight": 0.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N03",
+      "target": "N12",
+      "weight": -3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N04",
+      "target": "N02",
+      "weight": 4.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N04",
+      "target": "N08",
+      "weight": 6.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N04",
+      "target": "N09",
+      "weight": 9.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N04",
+      "target": "N12",
+      "weight": -1.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N05",
+      "target": "N03",
+      "weight": -3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N05",
+      "target": "N04",
+      "weight": -1.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N05",
+      "target": "N06",
+      "weight": 0.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N05",
+      "target": "N08",
+      "weight": -3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N05",
+      "target": "N12",
+      "weight": -10.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N06",
+      "target": "N01",
+      "weight": 3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N06",
+      "target": "N02",
+      "weight": 4.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N06",
+      "target": "N05",
+      "weight": 10.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N06",
+      "target": "N11",
+      "weight": 5.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N06",
+      "target": "N12",
+      "weight": -6.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N07",
+      "target": "N04",
+      "weight": 9.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N07",
+      "target": "N10",
+      "weight": 3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N08",
+      "target": "N01",
+      "weight": 4.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N08",
+      "target": "N05",
+      "weight": 8.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N08",
+      "target": "N10",
+      "weight": -1.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N08",
+      "target": "N12",
+      "weight": -3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N09",
+      "target": "N05",
+      "weight": 9.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N09",
+      "target": "N07",
+      "weight": 0.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N10",
+      "target": "N04",
+      "weight": 8.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N10",
+      "target": "N05",
+      "weight": 15.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N10",
+      "target": "N12",
+      "weight": 3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N11",
+      "target": "N08",
+      "weight": 2.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N11",
+      "target": "N12",
+      "weight": -6.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N12",
+      "target": "N08",
+      "weight": 15.0,
+      "bidirectional": false
+    }
+  ],
+  "metadata": {
+    "kind": "negative_small",
+    "seed": 2,
+    "negative_cycle": false,
+    "cycle_nodes": []
+  }
+}

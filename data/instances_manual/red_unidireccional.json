@@ -1,0 +1,43 @@
+{
+    "name":  "red_unidireccional",
+    "unit":  "km",
+    "directed":  true,
+    "nodes":  [
+                  {
+                      "id":  "P",
+                      "name":  "Nodo P"
+                  },
+                  {
+                      "id":  "Q",
+                      "name":  "Nodo Q"
+                  },
+                  {
+                      "id":  "R",
+                      "name":  "Nodo R"
+                  },
+                  {
+                      "id":  "T",
+                      "name":  "Nodo T"
+                  }
+              ],
+    "edges":  [
+                  {
+                      "source":  "P",
+                      "target":  "Q",
+                      "weight":  3,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "Q",
+                      "target":  "R",
+                      "weight":  2,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "R",
+                      "target":  "T",
+                      "weight":  1,
+                      "bidirectional":  true
+                  }
+              ]
+}

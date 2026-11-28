@@ -1,0 +1,422 @@
+{
+  "nonneg_n20_baja_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n20_baja_s42.json",
+    "label": "baja",
+    "num_nodes": 20,
+    "num_edges": 60,
+    "raw_edges": 60,
+    "seed": 42,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n20_alta_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n20_alta_s42.json",
+    "label": "alta",
+    "num_nodes": 20,
+    "num_edges": 152,
+    "raw_edges": 152,
+    "seed": 42,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n50_baja_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n50_baja_s42.json",
+    "label": "baja",
+    "num_nodes": 50,
+    "num_edges": 150,
+    "raw_edges": 150,
+    "seed": 42,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n50_alta_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n50_alta_s42.json",
+    "label": "alta",
+    "num_nodes": 50,
+    "num_edges": 980,
+    "raw_edges": 980,
+    "seed": 42,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n100_baja_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n100_baja_s42.json",
+    "label": "baja",
+    "num_nodes": 100,
+    "num_edges": 300,
+    "raw_edges": 300,
+    "seed": 42,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n100_alta_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n100_alta_s42.json",
+    "label": "alta",
+    "num_nodes": 100,
+    "num_edges": 3960,
+    "raw_edges": 3960,
+    "seed": 42,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "neg_n8_sinciclo_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n8_sinciclo_s42.json",
+    "label": "n/a",
+    "num_nodes": 8,
+    "num_edges": 24,
+    "raw_edges": 24,
+    "seed": 42,
+    "has_negative_weights": true,
+    "negative_cycle": false
+  },
+  "neg_n8_ciclo_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n8_ciclo_s42.json",
+    "label": "n/a",
+    "num_nodes": 8,
+    "num_edges": 26,
+    "raw_edges": 26,
+    "seed": 42,
+    "has_negative_weights": true,
+    "negative_cycle": true
+  },
+  "neg_n12_sinciclo_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n12_sinciclo_s42.json",
+    "label": "n/a",
+    "num_nodes": 12,
+    "num_edges": 36,
+    "raw_edges": 36,
+    "seed": 42,
+    "has_negative_weights": true,
+    "negative_cycle": false
+  },
+  "neg_n12_ciclo_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n12_ciclo_s42.json",
+    "label": "n/a",
+    "num_nodes": 12,
+    "num_edges": 39,
+    "raw_edges": 39,
+    "seed": 42,
+    "has_negative_weights": true,
+    "negative_cycle": true
+  },
+  "neg_n15_sinciclo_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n15_sinciclo_s42.json",
+    "label": "n/a",
+    "num_nodes": 15,
+    "num_edges": 45,
+    "raw_edges": 45,
+    "seed": 42,
+    "has_negative_weights": true,
+    "negative_cycle": false
+  },
+  "neg_n15_ciclo_s42": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n15_ciclo_s42.json",
+    "label": "n/a",
+    "num_nodes": 15,
+    "num_edges": 48,
+    "raw_edges": 48,
+    "seed": 42,
+    "has_negative_weights": true,
+    "negative_cycle": true
+  },
+  "nonneg_n20_baja_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n20_baja_s137.json",
+    "label": "baja",
+    "num_nodes": 20,
+    "num_edges": 60,
+    "raw_edges": 60,
+    "seed": 137,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n20_alta_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n20_alta_s137.json",
+    "label": "alta",
+    "num_nodes": 20,
+    "num_edges": 152,
+    "raw_edges": 152,
+    "seed": 137,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n50_baja_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n50_baja_s137.json",
+    "label": "baja",
+    "num_nodes": 50,
+    "num_edges": 150,
+    "raw_edges": 150,
+    "seed": 137,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n50_alta_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n50_alta_s137.json",
+    "label": "alta",
+    "num_nodes": 50,
+    "num_edges": 980,
+    "raw_edges": 980,
+    "seed": 137,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n100_baja_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n100_baja_s137.json",
+    "label": "baja",
+    "num_nodes": 100,
+    "num_edges": 300,
+    "raw_edges": 300,
+    "seed": 137,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n100_alta_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n100_alta_s137.json",
+    "label": "alta",
+    "num_nodes": 100,
+    "num_edges": 3960,
+    "raw_edges": 3960,
+    "seed": 137,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "neg_n8_sinciclo_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n8_sinciclo_s137.json",
+    "label": "n/a",
+    "num_nodes": 8,
+    "num_edges": 24,
+    "raw_edges": 24,
+    "seed": 137,
+    "has_negative_weights": true,
+    "negative_cycle": false
+  },
+  "neg_n8_ciclo_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n8_ciclo_s137.json",
+    "label": "n/a",
+    "num_nodes": 8,
+    "num_edges": 25,
+    "raw_edges": 25,
+    "seed": 137,
+    "has_negative_weights": true,
+    "negative_cycle": true
+  },
+  "neg_n12_sinciclo_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n12_sinciclo_s137.json",
+    "label": "n/a",
+    "num_nodes": 12,
+    "num_edges": 36,
+    "raw_edges": 36,
+    "seed": 137,
+    "has_negative_weights": true,
+    "negative_cycle": false
+  },
+  "neg_n12_ciclo_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n12_ciclo_s137.json",
+    "label": "n/a",
+    "num_nodes": 12,
+    "num_edges": 39,
+    "raw_edges": 39,
+    "seed": 137,
+    "has_negative_weights": true,
+    "negative_cycle": true
+  },
+  "neg_n15_sinciclo_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n15_sinciclo_s137.json",
+    "label": "n/a",
+    "num_nodes": 15,
+    "num_edges": 45,
+    "raw_edges": 45,
+    "seed": 137,
+    "has_negative_weights": true,
+    "negative_cycle": false
+  },
+  "neg_n15_ciclo_s137": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n15_ciclo_s137.json",
+    "label": "n/a",
+    "num_nodes": 15,
+    "num_edges": 48,
+    "raw_edges": 48,
+    "seed": 137,
+    "has_negative_weights": true,
+    "negative_cycle": true
+  },
+  "nonneg_n20_baja_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n20_baja_s2026.json",
+    "label": "baja",
+    "num_nodes": 20,
+    "num_edges": 60,
+    "raw_edges": 60,
+    "seed": 2026,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n20_alta_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n20_alta_s2026.json",
+    "label": "alta",
+    "num_nodes": 20,
+    "num_edges": 152,
+    "raw_edges": 152,
+    "seed": 2026,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n50_baja_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n50_baja_s2026.json",
+    "label": "baja",
+    "num_nodes": 50,
+    "num_edges": 150,
+    "raw_edges": 150,
+    "seed": 2026,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n50_alta_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n50_alta_s2026.json",
+    "label": "alta",
+    "num_nodes": 50,
+    "num_edges": 980,
+    "raw_edges": 980,
+    "seed": 2026,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n100_baja_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n100_baja_s2026.json",
+    "label": "baja",
+    "num_nodes": 100,
+    "num_edges": 300,
+    "raw_edges": 300,
+    "seed": 2026,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "nonneg_n100_alta_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/nonneg_n100_alta_s2026.json",
+    "label": "alta",
+    "num_nodes": 100,
+    "num_edges": 3960,
+    "raw_edges": 3960,
+    "seed": 2026,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "neg_n8_sinciclo_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n8_sinciclo_s2026.json",
+    "label": "n/a",
+    "num_nodes": 8,
+    "num_edges": 24,
+    "raw_edges": 24,
+    "seed": 2026,
+    "has_negative_weights": true,
+    "negative_cycle": false
+  },
+  "neg_n8_ciclo_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n8_ciclo_s2026.json",
+    "label": "n/a",
+    "num_nodes": 8,
+    "num_edges": 25,
+    "raw_edges": 25,
+    "seed": 2026,
+    "has_negative_weights": true,
+    "negative_cycle": true
+  },
+  "neg_n12_sinciclo_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n12_sinciclo_s2026.json",
+    "label": "n/a",
+    "num_nodes": 12,
+    "num_edges": 36,
+    "raw_edges": 36,
+    "seed": 2026,
+    "has_negative_weights": true,
+    "negative_cycle": false
+  },
+  "neg_n12_ciclo_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n12_ciclo_s2026.json",
+    "label": "n/a",
+    "num_nodes": 12,
+    "num_edges": 38,
+    "raw_edges": 38,
+    "seed": 2026,
+    "has_negative_weights": true,
+    "negative_cycle": true
+  },
+  "neg_n15_sinciclo_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n15_sinciclo_s2026.json",
+    "label": "n/a",
+    "num_nodes": 15,
+    "num_edges": 45,
+    "raw_edges": 45,
+    "seed": 2026,
+    "has_negative_weights": true,
+    "negative_cycle": false
+  },
+  "neg_n15_ciclo_s2026": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/neg_n15_ciclo_s2026.json",
+    "label": "n/a",
+    "num_nodes": 15,
+    "num_edges": 49,
+    "raw_edges": 49,
+    "seed": 2026,
+    "has_negative_weights": true,
+    "negative_cycle": true
+  },
+  "manual_red_casos_especiales": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/manual_red_casos_especiales.json",
+    "label": "n/a",
+    "num_nodes": 6,
+    "num_edges": 6,
+    "raw_edges": 10,
+    "seed": null,
+    "has_negative_weights": true,
+    "negative_cycle": null
+  },
+  "manual_red_ciclo_negativo_aislado": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/manual_red_ciclo_negativo_aislado.json",
+    "label": "n/a",
+    "num_nodes": 9,
+    "num_edges": 9,
+    "raw_edges": 9,
+    "seed": null,
+    "has_negative_weights": true,
+    "negative_cycle": null
+  },
+  "manual_red_ejemplo_dirigida": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/manual_red_ejemplo_dirigida.json",
+    "label": "n/a",
+    "num_nodes": 5,
+    "num_edges": 5,
+    "raw_edges": 5,
+    "seed": null,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "manual_red_empates": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/manual_red_empates.json",
+    "label": "n/a",
+    "num_nodes": 5,
+    "num_edges": 5,
+    "raw_edges": 5,
+    "seed": null,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  },
+  "manual_red_negativa_valida": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/manual_red_negativa_valida.json",
+    "label": "n/a",
+    "num_nodes": 5,
+    "num_edges": 6,
+    "raw_edges": 6,
+    "seed": null,
+    "has_negative_weights": true,
+    "negative_cycle": null
+  },
+  "manual_red_unidireccional": {
+    "path": "C:/Users/alons/OneDrive/Desktop/FES Aragón/Proyecto Final II - Consulta y optimización de rutas en una red de transporte/data/instances_exp/manual_red_unidireccional.json",
+    "label": "n/a",
+    "num_nodes": 4,
+    "num_edges": 4,
+    "raw_edges": 3,
+    "seed": null,
+    "has_negative_weights": false,
+    "negative_cycle": null
+  }
+}

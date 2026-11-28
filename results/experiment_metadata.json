@@ -1,0 +1,82 @@
+{
+  "started_utc": "2026-11-28T19:31:11.680836+00:00",
+  "python_version": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\alons\\OneDrive\\Desktop\\FES Aragón\\Proyecto Final II - Consulta y optimización de rutas en una red de transporte\\.venv\\Scripts\\python.exe",
+  "implementation": "CPython",
+  "os": "Windows-11-10.0.26200-SP0",
+  "os_release": "11",
+  "machine": "AMD64",
+  "cpu": "Intel(R) Core(TM) Ultra 5 235U",
+  "cpu_logical_cores": 14,
+  "dependencies": {
+    "colorama": "0.4.6",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "iniconfig": "2.3.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pip": "26.1.1",
+    "pluggy": "1.7.0",
+    "Pygments": "2.21.0",
+    "pyparsing": "3.3.3",
+    "pytest": "9.2.0",
+    "python-dateutil": "4.0.0",
+    "tzdata": "2026.6"
+  },
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "timeout_seconds": 30.0,
+  "warmup_runs": 1,
+  "repetitions": 5,
+  "blocks": [
+    "tamano_conectividad",
+    "consultas_repetidas",
+    "costos_negativos",
+    "casos_especiales"
+  ],
+  "methods": [
+    "Dijkstra",
+    "Floyd-Warshall"
+  ],
+  "timing": {
+    "clock": "time.perf_counter_ns",
+    "clock_resolution_s": 1e-07,
+    "garbage_collector": "gc.collect() antes y gc deshabilitado durante el núcleo",
+    "core": "prepare + consultas + contadores de resumen (resultados no retenidos)",
+    "excluded_from_core": [
+      "lectura de archivo",
+      "generación de instancias",
+      "impresión",
+      "dibujo"
+    ],
+    "total_time_ms": "lectura de archivo + núcleo (unitario) + resumen de resultados",
+    "submillisecond_batching": {
+      "threshold_ms": 1.0,
+      "target_batch_ms": 20.0,
+      "max_batch_size": 100000,
+      "rule": "si el calentamiento dura < 1 ms, batch_size = ceil(20 ms / t_calentamiento)"
+    }
+  },
+  "memory": {
+    "tool": "tracemalloc",
+    "scope": "una ejecución dedicada del núcleo por configuración (sin cronometrar); pico - base; incluye matrices/cachés del algoritmo y contadores"
+  },
+  "timeout_enforcement": "proceso hijo (spawn) por configuración; si una ejecución excede el límite se termina el proceso y las ejecuciones pendientes se registran con status TIMEOUT sin tiempo",
+  "random_vs_deterministic": "bloques 1-3 con 3 semillas; bloque 4 (manual) 1 configuración",
+  "correctness_check": "Bloques 3-4: referencia Bellman-Ford independiente; bloques 1-2: acuerdo Dijkstra vs Floyd-Warshall",
+  "finished_utc": "2026-11-28T19:33:22.816326+00:00",
+  "wall_time_seconds": 130.76816420000068,
+  "num_instances": 42,
+  "num_configurations": 250,
+  "num_raw_rows": 1500,
+  "num_timeouts": 0,
+  "num_errors": 0,
+  "memory_run_timeouts": 0
+}

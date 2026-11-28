@@ -1,0 +1,99 @@
+{
+    "name":  "red_ciclo_negativo_aislado",
+    "unit":  "min",
+    "directed":  true,
+    "nodes":  [
+                  {
+                      "id":  "S",
+                      "name":  "Nodo S"
+                  },
+                  {
+                      "id":  "N1",
+                      "name":  "Nodo N1"
+                  },
+                  {
+                      "id":  "N2",
+                      "name":  "Nodo N2"
+                  },
+                  {
+                      "id":  "N3",
+                      "name":  "Nodo N3"
+                  },
+                  {
+                      "id":  "T",
+                      "name":  "Nodo T"
+                  },
+                  {
+                      "id":  "A",
+                      "name":  "Nodo A"
+                  },
+                  {
+                      "id":  "B",
+                      "name":  "Nodo B"
+                  },
+                  {
+                      "id":  "C",
+                      "name":  "Nodo C"
+                  },
+                  {
+                      "id":  "D",
+                      "name":  "Nodo D"
+                  }
+              ],
+    "edges":  [
+                  {
+                      "source":  "S",
+                      "target":  "N1",
+                      "weight":  2,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "N1",
+                      "target":  "N2",
+                      "weight":  1,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "N2",
+                      "target":  "N3",
+                      "weight":  "-3",
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "N3",
+                      "target":  "N1",
+                      "weight":  1,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "N3",
+                      "target":  "T",
+                      "weight":  1,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "A",
+                      "target":  "B",
+                      "weight":  3,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "A",
+                      "target":  "C",
+                      "weight":  1,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "C",
+                      "target":  "B",
+                      "weight":  1,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "B",
+                      "target":  "D",
+                      "weight":  2,
+                      "bidirectional":  false
+                  }
+              ]
+}

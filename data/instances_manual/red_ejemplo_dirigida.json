@@ -1,0 +1,59 @@
+{
+    "name":  "red_ejemplo_dirigida",
+    "unit":  "km",
+    "directed":  true,
+    "nodes":  [
+                  {
+                      "id":  "A",
+                      "name":  "Nodo A"
+                  },
+                  {
+                      "id":  "B",
+                      "name":  "Nodo B"
+                  },
+                  {
+                      "id":  "C",
+                      "name":  "Nodo C"
+                  },
+                  {
+                      "id":  "D",
+                      "name":  "Nodo D"
+                  },
+                  {
+                      "id":  "Z",
+                      "name":  "Nodo Z"
+                  }
+              ],
+    "edges":  [
+                  {
+                      "source":  "A",
+                      "target":  "B",
+                      "weight":  4,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "A",
+                      "target":  "C",
+                      "weight":  1,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "C",
+                      "target":  "B",
+                      "weight":  2,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "B",
+                      "target":  "D",
+                      "weight":  1,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "C",
+                      "target":  "D",
+                      "weight":  5,
+                      "bidirectional":  false
+                  }
+              ]
+}

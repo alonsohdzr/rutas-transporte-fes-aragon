@@ -1,0 +1,59 @@
+{
+    "name":  "red_empates",
+    "unit":  "km",
+    "directed":  true,
+    "nodes":  [
+                  {
+                      "id":  "A",
+                      "name":  "Nodo A"
+                  },
+                  {
+                      "id":  "B",
+                      "name":  "Nodo B"
+                  },
+                  {
+                      "id":  "C",
+                      "name":  "Nodo C"
+                  },
+                  {
+                      "id":  "D",
+                      "name":  "Nodo D"
+                  },
+                  {
+                      "id":  "E",
+                      "name":  "Nodo E"
+                  }
+              ],
+    "edges":  [
+                  {
+                      "source":  "A",
+                      "target":  "B",
+                      "weight":  2,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "A",
+                      "target":  "C",
+                      "weight":  2,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "B",
+                      "target":  "D",
+                      "weight":  3,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "C",
+                      "target":  "D",
+                      "weight":  3,
+                      "bidirectional":  false
+                  },
+                  {
+                      "source":  "D",
+                      "target":  "E",
+                      "weight":  1,
+                      "bidirectional":  false
+                  }
+              ]
+}

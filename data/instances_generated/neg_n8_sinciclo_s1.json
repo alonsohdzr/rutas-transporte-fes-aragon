@@ -1,0 +1,191 @@
+{
+  "name": "neg_n8_sinciclo_s1",
+  "unit": "min",
+  "directed": true,
+  "nodes": [
+    {
+      "id": "N1",
+      "name": "Nodo 1"
+    },
+    {
+      "id": "N2",
+      "name": "Nodo 2"
+    },
+    {
+      "id": "N3",
+      "name": "Nodo 3"
+    },
+    {
+      "id": "N4",
+      "name": "Nodo 4"
+    },
+    {
+      "id": "N5",
+      "name": "Nodo 5"
+    },
+    {
+      "id": "N6",
+      "name": "Nodo 6"
+    },
+    {
+      "id": "N7",
+      "name": "Nodo 7"
+    },
+    {
+      "id": "N8",
+      "name": "Nodo 8"
+    }
+  ],
+  "edges": [
+    {
+      "source": "N1",
+      "target": "N2",
+      "weight": 5.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N1",
+      "target": "N3",
+      "weight": 2.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N1",
+      "target": "N6",
+      "weight": -2.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N1",
+      "target": "N8",
+      "weight": 4.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N2",
+      "target": "N1",
+      "weight": 5.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N2",
+      "target": "N3",
+      "weight": 2.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N2",
+      "target": "N8",
+      "weight": 3.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N3",
+      "target": "N1",
+      "weight": 2.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N3",
+      "target": "N4",
+      "weight": 6.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N3",
+      "target": "N5",
+      "weight": -10.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N3",
+      "target": "N8",
+      "weight": 4.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N4",
+      "target": "N5",
+      "weight": -9.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N4",
+      "target": "N8",
+      "weight": 1.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N5",
+      "target": "N1",
+      "weight": 16.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N5",
+      "target": "N3",
+      "weight": 17.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N5",
+      "target": "N4",
+      "weight": 18.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N6",
+      "target": "N2",
+      "weight": 7.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N6",
+      "target": "N8",
+      "weight": 8.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N7",
+      "target": "N1",
+      "weight": 19.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N7",
+      "target": "N3",
+      "weight": 19.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N7",
+      "target": "N6",
+      "weight": 10.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N7",
+      "target": "N8",
+      "weight": 14.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N8",
+      "target": "N3",
+      "weight": 6.0,
+      "bidirectional": false
+    },
+    {
+      "source": "N8",
+      "target": "N4",
+      "weight": 3.0,
+      "bidirectional": false
+    }
+  ],
+  "metadata": {
+    "kind": "negative_small",
+    "seed": 1,
+    "negative_cycle": false,
+    "cycle_nodes": []
+  }
+}
